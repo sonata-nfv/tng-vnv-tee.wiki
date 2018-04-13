@@ -18,7 +18,7 @@ The TTCN3 tester will execute `runner.sh` in package root folder. You could use 
 docker run --rm -v tee:/workspace registry.sonata-nfv.eu:5000/tng-vnv-tester-ttcn3 ttcn3_start ${workspace.absolutePath}/test-suite-binary ${workspace.absolutePath}/config
 ```
 
-Test result will be marked based on following condition:
+TTCN3 test will write the results in a text file. If the test finished without error, TEE will parse the results text file to get the test results. Test result will be marked based on following condition:
 * none 0 value = ERROR
 * has TTCN3 tests fail = FAILED
 * has TTCN3 tests success = SUCCESS

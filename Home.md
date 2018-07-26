@@ -4,6 +4,6 @@ Welcome to the tng-vnv-tee wiki
 
 The documentation of the tng-vnv-tee is covered below. 
 
-*  XXXX
-*  XXXX
+*  [Component View](https://github.com/sonata-nfv/tng-vnv-tee/wiki/Component-View)
+*  [Test plugin support](https://github.com/sonata-nfv/tng-vnv-tee/wiki/Test-Execution-Engine-tester-support)
 
